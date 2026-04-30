@@ -1,0 +1,14 @@
+{
+  "name": "npm-package---near-key-manager",
+  "version": "1.0.0",
+  "description": "Build an npm package for key manager on NEAR.  **THE VIRAL LOOP:** Developer needs key manager \u2192 Fin",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "near",
+    "ai"
+  ],
+  "license": "MIT"
+}
